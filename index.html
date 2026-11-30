@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kaivalya, Technical Product Manager</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Kaivalya, Technical Product Manager at ICICI Bank, IIT Roorkee '25. Builds with AI: upsorb, an AI homework platform built solo, plus shipped banking products and prototypes.">
+<meta name="description" content="Kaivalya, Technical Product Manager at ICICI Bank, IIT Roorkee '25. Builds with AI: Upsorb, an AI homework platform built solo, plus shipped banking products and prototypes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kai-013.github.io/">
 <meta property="og:title" content="Kaivalya, Technical Product Manager. Builds with AI.">
-<meta property="og:description" content="TPM at ICICI Bank, IIT Roorkee '25. Shipped banking products, and built upsorb, an AI homework platform, solo.">
+<meta property="og:description" content="TPM at ICICI Bank, IIT Roorkee '25. Shipped banking products, and built Upsorb, an AI homework platform, solo.">
 <meta property="og:image" content="https://kai-013.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -732,6 +732,26 @@ details.ven[open] > summary .ven-tog::after{content:"−"}
 details.ven[open] > summary{border-bottom:0}
 details.ven > .proj{border-top-left-radius:0;border-top-right-radius:0}
 @media (max-width:720px){details.ven > summary{grid-template-columns:1fr auto;gap:4px 12px} .ven-line{grid-column:1/-1;grid-row:2;font-size:14px} .ven-stat{grid-column:1;grid-row:3;font-size:15px} .ven-tog{grid-column:2;grid-row:1}}
+/* résumé preview */
+.rz{width:min(860px,calc(100vw - 32px));max-width:none;height:calc(100dvh - 32px);max-height:none;margin:auto;padding:0;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);overflow:hidden}
+html:has(.rz[open]){overflow:hidden}
+.rz[open]{display:flex;flex-direction:column}
+.rz::backdrop{background:rgba(0,0,0,.65)}
+.rz-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1.5px solid var(--ink)}
+.rz-bar b{font-family:var(--display);font-size:18px;margin-right:auto}
+.rz-zoom{display:none}
+.rz-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#fff}
+.rz-page{position:relative}
+.rz-page img{display:block;width:100%;height:auto}
+.rz-page a{position:absolute}
+.rz-page a:hover{background:rgba(127,167,245,.25)}
+.rz-page a:focus-visible{outline:2px solid #2F5FD0}
+@media (max-width:640px){
+  .rz{width:100vw;height:100dvh;border:0}
+  .rz-bar{padding:8px 10px;gap:8px} .rz-bar .btn{padding:8px 11px;font-size:14px}
+  .rz-zoom{display:inline-flex}
+  .rz.zoomed .rz-page{width:230%}
+}
 /* ===== Theme v2.1: minimal · pastel blue + orange on black · pixel accents · space · math · nature ===== */
 :root{
   --bg:#FBF8F4; --surface:#FFFFFF; --ink:#121314; --muted:#5F6368; --line:#E6E2DC;
@@ -963,8 +983,8 @@ o──┘</pre>
     <p class="lede">Hi, I'm Kaivalya, an <strong class="uline">IIT Roorkee</strong> Electrical Engineering graduate and Technical Product Manager at ICICI Bank. I start with empathy: understand the problem from the user's side, then build the tech that closes the gap. I prototype ideas fast with Claude Code and know LLMs well.</p>
     <div class="cta">
       <a class="btn primary" href="#work">See my work</a>
-      <a class="btn pet" href="#upsorb"><i class="pulse" aria-hidden="true"></i>My pet project: upsorb <span aria-hidden="true">↓</span></a>
-      <a class="btn ghost" href="resume.pdf" download="Kaivalya_Resume.pdf">Résumé ↓</a>
+      <a class="btn pet" href="#upsorb"><i class="pulse" aria-hidden="true"></i>My pet project: Upsorb <span aria-hidden="true">↓</span></a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener" data-resume>Résumé</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/kaivalya-7b7462222" target="_blank" rel="noopener">LinkedIn</a>
     </div>
 
@@ -1208,7 +1228,7 @@ o──┘</pre>
         <div class="up-hero">
           <div class="up-copy">
             <div class="top"><span class="label">Featured · Apr 2026 – now · <span class="live"><i class="pulse" aria-hidden="true"></i>Live</span></span></div>
-            <h3 class="up-title">upsorb: see where every student is stuck, and fix it</h3>
+            <h3 class="up-title">Upsorb: see where every student is stuck and fix it</h3>
             <p class="pitch">An AI homework platform for schools that want to raise teaching quality. Students get hints, not answers. Teachers see exactly where each student is stuck, and fix it in a click with personalised actions.</p>
             <ul class="up-stats">
               <li><b>0 → live</b><span>built and shipped solo, as PM</span></li>
@@ -1216,11 +1236,11 @@ o──┘</pre>
               <li><b>₹325 → ₹94</b><span>AI cost per student per month</span></li>
             </ul>
             <div class="cta">
-              <a class="btn primary" href="https://upsorb.in" target="_blank" rel="noopener">Visit upsorb.in ↗</a>
+              <a class="btn primary" href="https://upsorb.in" target="_blank" rel="noopener">Visit Upsorb.in ↗</a>
               <a class="btn ghost" href="https://www.youtube.com/watch?v=tOl0j2bf_nk" target="_blank" rel="noopener">▶ Watch the demo</a>
             </div>
           </div>
-          <figure class="phone hero-phone"><img src="img/upsorb/action.jpg" alt="upsorb Action Lab: students grouped into needs help, getting there and doing well for Geometric Progression" loading="lazy"></figure>
+          <figure class="phone hero-phone"><img src="img/upsorb/action.jpg" alt="Upsorb Action Lab: students grouped into needs help, getting there and doing well for Geometric Progression" loading="lazy"></figure>
         </div>
 
         <details class="more">
@@ -1249,7 +1269,7 @@ o──┘</pre>
               <p class="label part-n">02 · The solution</p>
               <h4>One loop: set → learn → diagnose → act</h4>
               <p>Teachers set homework in minutes. Students solve it with an AI tutor that guides instead of answering. Every answer is graded by subtopic and depth of understanding (Bloom's levels), and the Action Lab turns that into groups, assigns each group the resources it needs, and drafts a ready lesson plan, all in one place.</p>
-              <ol class="uv-loop" aria-label="The upsorb loop">
+              <ol class="uv-loop" aria-label="The Upsorb loop">
                 <li><b>Set</b><span>homework in minutes</span></li>
                 <li><b>Learn</b><span>hints, not answers</span></li>
                 <li><b>Diagnose</b><span>subtopic × Bloom's level</span></li>
@@ -1324,7 +1344,7 @@ o──┘</pre>
             <div class="up-part">
               <p class="label part-n">06 · Proof</p>
               <div class="proof">
-                <a class="proof-card" href="https://upsorb.in" target="_blank" rel="noopener"><b>Live product ↗</b><span>upsorb.in, in production</span></a>
+                <a class="proof-card" href="https://upsorb.in" target="_blank" rel="noopener"><b>Live product ↗</b><span>Upsorb.in, in production</span></a>
                 <a class="proof-card" href="https://www.youtube.com/watch?v=tOl0j2bf_nk" target="_blank" rel="noopener"><b>Demo video ↗</b><span>Full walkthrough on YouTube</span></a>
               </div>
             </div>
@@ -1342,7 +1362,7 @@ o──┘</pre>
             <li><b>78%</b><span>of users who invest once stay active</span></li>
             <li><b>16M of 37.4M</b><span>demat accounts active in the last 3 months</span></li>
           </ul>
-          <div class="gw-links"><span class="label">Try the prototypes</span><a href="https://warm-screen-world.lovable.app/" target="_blank" rel="noopener">Groww Feed ↗</a><a href="https://groalui.lovable.app/" target="_blank" rel="noopener">Groal ↗</a></div>
+          <div class="gw-links"><span class="label">Try the prototypes</span><a href="https://warm-screen-world.lovable.app/" target="_blank" rel="noopener">Groww Feed ↗</a><a href="https://groalui.lovable.app/" target="_blank" rel="noopener">Groww Goal ↗</a></div>
 
           <div class="lcd gwd" aria-roledescription="carousel" aria-label="Groww retention deck">
             <div class="lcd-track" tabindex="0">
@@ -1422,7 +1442,7 @@ o──┘</pre>
                   <ol class="gw-rice">
                     <li class="pick"><b>Groww Learn</b><span>Gamified learning + paper trading, in your language</span><em class="vh">Very high</em></li>
                     <li class="pick"><b>Groww Feed</b><span>News personalised to your portfolio and watchlist</span><em class="hi">High</em></li>
-                    <li class="pick"><b>Groal</b><span>Goal-based SIPs with funds explained in plain words</span><em class="hi">High</em></li>
+                    <li class="pick"><b>Groww Goal</b><span>Goal-based SIPs with funds explained in plain words</span><em class="hi">High</em></li>
                     <li><b>Groww Baba</b><span>AI assistant for doubts and feature discovery</span><em>Mid</em></li>
                     <li><b>Function trading</b><span>No-code AI triggers for advanced traders</span><em>Low</em></li>
                   </ol>
@@ -1462,16 +1482,16 @@ o──┘</pre>
               <section class="lcd-s" aria-label="Slide 8 of 9">
                 <div class="lcd-txt">
                   <p class="lcd-k">07 · Solution 3</p>
-                  <h4>Groal: <b>invest for a goal, not a ticker</b></h4>
+                  <h4>Groww Goal: <b>invest for a goal, not a ticker</b></h4>
                   <ul class="gw-list">
                     <li>Set a target and timeline, get the <b>monthly SIP</b> you need</li>
                     <li>Funds compared <b>in plain words</b>, costs included</li>
                     <li><b>UPI round-off</b> savings that invest automatically</li>
                   </ul>
                   <p class="gw-reach"><b>60–70%</b> of new users it could reach (estimate)</p>
-                  <a class="gw-try" href="https://groalui.lovable.app/" target="_blank" rel="noopener">Try the Groal prototype ↗</a>
+                  <a class="gw-try" href="https://groalui.lovable.app/" target="_blank" rel="noopener">Try the Groww Goal prototype ↗</a>
                 </div>
-                <img src="img/groww/goal.jpg" alt="Groal prototype screens: goal list with progress and a suggested fund explained in plain words" loading="lazy">
+                <img src="img/groww/goal.jpg" alt="Groww Goal prototype screens: goal list with progress and a suggested fund explained in plain words" loading="lazy">
               </section>
 
               <section class="lcd-s lcd-wide" aria-label="Slide 9 of 9">
@@ -1481,7 +1501,7 @@ o──┘</pre>
                   <div class="gw-met">
                     <div><b>Groww Learn</b><span>% of course completed</span><span>Paper trades in first 30 days</span><span>Contest participation</span><span class="key">Paper traders → real investors</span></div>
                     <div><b>Groww Feed</b><span>Daily active users</span><span>Time spent on feed</span><span>Searches per day</span><span>Scroll depth</span></div>
-                    <div><b>Groal</b><span>Goals created per month</span><span>Goal completion rate</span><span>% using round-off</span><span>Avg SIP per goal</span></div>
+                    <div><b>Groww Goal</b><span>Goals created per month</span><span>Goal completion rate</span><span>% using round-off</span><span>Avg SIP per goal</span></div>
                   </div>
                 </div>
               </section>
@@ -2004,7 +2024,7 @@ o──┘</pre>
       <span class="email" id="email">itsmekaivalya13@gmail.com</span>
       <button class="btn primary" id="copy" type="button">Copy email</button>
       <a class="btn ghost" href="tel:+919335900425">+91 93359 00425</a>
-      <a class="btn ghost" href="resume.pdf" download="Kaivalya_Resume.pdf">Résumé ↓</a>
+      <a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener" data-resume>Résumé</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/kaivalya-7b7462222" target="_blank" rel="noopener">LinkedIn ↗</a>
       <span class="copied" id="copied" hidden>Copied</span>
     </div>
@@ -2012,6 +2032,26 @@ o──┘</pre>
     <p class="fine">Kaivalya · Updated Nov 2026</p>
   </footer>
 </div>
+
+<dialog class="rz" id="resume-view" aria-labelledby="rz-title">
+  <div class="rz-bar">
+    <b id="rz-title">Résumé</b>
+    <button class="btn ghost rz-zoom" type="button" aria-pressed="false">Zoom</button>
+    <a class="btn primary" href="resume.pdf" download="Kaivalya_Resume.pdf">Download ↓</a>
+    <button class="btn ghost rz-x" type="button" aria-label="Close résumé preview">✕</button>
+  </div>
+  <div class="rz-scroll" tabindex="0" role="region" aria-label="Résumé page">
+      <div class="rz-page">
+        <img src="img/resume.png" width="1571" height="2222" loading="lazy" alt="Kaivalya's one-page résumé. Use Download for the PDF with selectable text.">
+        <a href="mailto:itsmekaivalya13@gmail.com" aria-label="Email Kaivalya" style="left:36.30%;top:4.98%;width:21.31%;height:1.38%"></a>
+        <a href="https://www.linkedin.com/in/kaivalya-7b7462222" target="_blank" rel="noopener" aria-label="LinkedIn profile" style="left:59.67%;top:4.98%;width:19.30%;height:1.38%"></a>
+        <a href="https://upsorb.in/login" target="_blank" rel="noopener" aria-label="Upsorb" style="left:42.90%;top:40.43%;width:16.10%;height:1.85%"></a>
+        <a href="https://warm-screen-world.lovable.app" target="_blank" rel="noopener" aria-label="Groww prototype 1" style="left:47.13%;top:62.03%;width:4.46%;height:1.85%"></a>
+        <a href="https://groalui.lovable.app" target="_blank" rel="noopener" aria-label="Groww prototype 2" style="left:51.81%;top:62.03%;width:4.46%;height:1.85%"></a>
+        <a href="https://tinyurl.com/443sat7w" target="_blank" rel="noopener" aria-label="Groww deck" style="left:55.94%;top:62.03%;width:5.20%;height:1.85%"></a>
+      </div>
+  </div>
+</dialog>
 
 <script>
 document.getElementById('copy').addEventListener('click', function(){
@@ -2021,6 +2061,21 @@ document.getElementById('copy').addEventListener('click', function(){
     var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
   try { navigator.clipboard.writeText(t).then(show, fallback); } catch(e){ fallback(); }
 });
+/* résumé preview; without JS or <dialog> support the link just opens the PDF */
+(function(){
+  var d = document.getElementById('resume-view'); if(!d || !d.showModal) return;
+  var z = d.querySelector('.rz-zoom'), sc = d.querySelector('.rz-scroll');
+  function zoom(on){ d.classList.toggle('zoomed', on); z.setAttribute('aria-pressed', on); z.textContent = on ? 'Fit' : 'Zoom'; }
+  [].forEach.call(document.querySelectorAll('[data-resume]'), function(a){
+    a.addEventListener('click', function(e){
+      if(e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); zoom(false); d.showModal(); sc.scrollTop = sc.scrollLeft = 0;
+    });
+  });
+  z.addEventListener('click', function(){ zoom(!d.classList.contains('zoomed')); });
+  d.querySelector('.rz-x').addEventListener('click', function(){ d.close(); });
+  d.addEventListener('click', function(e){ if(e.target === d) d.close(); });
+})();
 </script>
 <script>
 (function(){
