@@ -754,7 +754,11 @@ html,body{overflow-x:clip}
 body{background-color:var(--bg)}
 h1,h2,h3{letter-spacing:-.02em}
 .label{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em}
-.hl{background:linear-gradient(transparent 55%,var(--mark-soft) 55%)}
+.hl{background:var(--mark-soft)}
+.job .job-sum{line-height:1.95}
+.uline{color:inherit;text-decoration:underline;text-decoration-color:var(--blue-2);text-decoration-thickness:2px;text-underline-offset:.2em;text-decoration-skip-ink:none}
+.uline.o{text-decoration-color:var(--orange-2);text-decoration-thickness:.07em;text-underline-offset:.14em}
+.hero p.lede .uline{color:var(--ink);font-weight:600}
 
 /* nav */
 nav{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(6px)}
@@ -774,9 +778,6 @@ header.hero{position:relative;padding-top:132px}
 header.hero > *:not(.hero-decor){position:relative;z-index:1}
 .hero h1{font-weight:700;font-size:clamp(34px,5.2vw,58px);max-width:none;line-height:1.2}
 .hero p.lede{font-size:clamp(16px,1.8vw,17.5px);max-width:58ch;margin-top:46px}
-.hero p.lede .det.iit{display:inline;padding:1px 5px;box-shadow:0 0 0 1.5px var(--c);color:var(--ink);font-weight:600}
-.hero p.lede .det.iit::before{font-size:11px;padding:3px 6px 2px;bottom:calc(100% + 3px);left:-1.5px}
-.hero p.lede .det.iit::after{width:5px;height:5px;right:-3px;bottom:-3px}
 .hero .cta{margin-top:36px}
 header.hero{padding-bottom:72px}
 .hero .label{color:var(--blue-3)}
@@ -794,9 +795,6 @@ header.hero{padding-bottom:72px}
 .code-art.r{left:calc(100% + 36px);top:360px;color:var(--blue-3);opacity:.65}
 @media (min-width:1300px){.code-art{display:block}}
 .hero h1 .l1{white-space:nowrap}
-.hero h1 .det.ai{display:inline;padding:0 .08em;box-shadow:0 0 0 2px var(--c)}
-.hero h1 .det.ai::before{left:calc(100% + .45em);bottom:auto;top:.36em;font-size:12px;letter-spacing:.03em}
-.hero h1 .det.ai::after{right:-4px;bottom:-4px}
 .planet svg{display:block;width:100%;height:auto;animation:float 8s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
 
@@ -965,8 +963,8 @@ o──┼──o──┘
 o──┘</pre>
     </div>
     <p class="label">Technical Product Manager · ICICI Bank · IIT Roorkee '25</p>
-    <h1>Technical<br><span class="l1">product manager.</span><br>Builds with <span class="det o ai" data-label="ai 0.99">AI</span>.</h1>
-    <p class="lede">Hi, I'm Kaivalya, an <strong class="det iit" data-label="iit_r 1.00">IIT Roorkee</strong> Electrical Engineering graduate and Technical Product Manager at ICICI Bank. I start with empathy: understand the problem from the user's side, then build the tech that closes the gap. I prototype ideas fast with Claude Code and know LLMs well.</p>
+    <h1>Technical<br><span class="l1">product manager.</span><br>Builds with <span class="uline o">AI</span>.</h1>
+    <p class="lede">Hi, I'm Kaivalya, an <strong class="uline">IIT Roorkee</strong> Electrical Engineering graduate and Technical Product Manager at ICICI Bank. I start with empathy: understand the problem from the user's side, then build the tech that closes the gap. I prototype ideas fast with Claude Code and know LLMs well.</p>
     <div class="cta">
       <a class="btn primary" href="#work">See my work</a>
       <a class="btn pet" href="#upsorb"><i class="pulse" aria-hidden="true"></i>My pet project: upsorb <span aria-hidden="true">↓</span></a>
