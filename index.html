@@ -806,15 +806,11 @@ header.hero{padding-bottom:72px}
 /* pixel palette for the svg renderer */
 .c-k{fill:var(--ink)} .c-p{fill:var(--blue-2)} .c-l{fill:#E4EEFF} .c-d{fill:var(--blue-3)} .c-o{fill:var(--orange-2)} .c-r{fill:#FFC6A6}
 
-/* sections: ML detection frames on headings */
+/* sections: underlined headings */
 .sec-head{border-bottom:1.5px solid var(--ink);padding-bottom:14px}
 .sec-head h2{font-weight:700}
+.sec-head h2 .uline{text-decoration-thickness:.07em;text-underline-offset:.14em}
 .sec-head .label{color:var(--muted)}
-.sec-head h2{padding-top:26px}
-.det{position:relative;display:inline-block;--c:var(--blue-2);box-shadow:0 0 0 1.5px var(--c);padding:2px 10px 4px}
-.det.o{--c:var(--orange-2)}
-.det::before{content:attr(data-label);position:absolute;left:-1.5px;bottom:calc(100% + 1px);font:500 12px/1 var(--mono);letter-spacing:.03em;background:var(--c);color:#121314;padding:4px 7px 3px;white-space:nowrap}
-.det::after{content:"";position:absolute;right:-4px;bottom:-4px;width:7px;height:7px;background:var(--c)}
 /* achievements in background */
 .ach-label{margin:56px 0 0}
 #background .strip{margin-top:18px}
@@ -2077,11 +2073,9 @@ document.getElementById('copy').addEventListener('click', function(){
       out+='<i class="'+t+'" style="left:'+x.toFixed(1)+'%;top:'+y.toFixed(1)+'%;animation-delay:'+(rnd()*3.4).toFixed(2)+'s;opacity:'+(.45+rnd()*.5).toFixed(2)+'"></i>'; n++; }
     fs.innerHTML=out; }
 
-  /* ML detection frames on section headings */
-  var scores=['0.99','0.97','0.98','0.96'];
+  /* underlines on section headings */
   [].forEach.call(document.querySelectorAll('.sec-head h2'),function(h,i){
-    var sp=document.createElement('span'); sp.className='det'+(i%2?' o':'');
-    sp.dataset.label=h.textContent.trim().toLowerCase().replace(/[^a-z]+/g,'_')+' '+scores[i%4];
+    var sp=document.createElement('span'); sp.className='uline'+(i%2?' o':'');
     while(h.firstChild) sp.appendChild(h.firstChild); h.appendChild(sp); });
   var lt; addEventListener('resize',function(){ clearTimeout(lt); lt=setTimeout(land,150); });
 
